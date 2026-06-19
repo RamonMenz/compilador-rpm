@@ -1,0 +1,4 @@
+inteiro x = 10;
+se (x) {
+    escreva(x);
+}

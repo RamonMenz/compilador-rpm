@@ -1,0 +1,16 @@
+inteiro x = 10;
+real y = 2.5;
+logico ativo = verdadeiro;
+texto nome = "compilador";
+
+enquanto (x > 0) {
+    inteiro z = x + 1;
+    x = x - 1;
+    escreva(z);
+}
+
+se (y > 1.0) {
+    escreva(nome);
+} senao {
+    escreva(ativo);
+}

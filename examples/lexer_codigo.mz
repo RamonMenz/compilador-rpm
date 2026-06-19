@@ -1,0 +1,12 @@
+inteiro x = 10;
+inteiro y = 3;
+real resultado = 0.0;
+logico continua = verdadeiro;
+
+enquanto (x > 0) {
+    resultado = x // y;
+    resultado = x ^ 2;
+    resultado = x % y;
+    x = x - 1;
+    escreva(resultado);
+}

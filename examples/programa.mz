@@ -1,0 +1,15 @@
+inteiro x = 10;
+inteiro y = 3;
+real resultado = 0.0;
+
+enquanto (x > 0) {
+    resultado = x // y;
+    se (resultado > 1.0) {
+        escreva(resultado);
+    } senao {
+        escreva(x);
+    }
+    resultado = x ^ 2;
+    x = x - 1;
+}
+escreva(resultado);

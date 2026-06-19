@@ -1,0 +1,5 @@
+para (inteiro i = 1; i <= 10; i = i + 1) {
+    se (i % 2 == 0) {
+        escreva(i);
+    }
+}
